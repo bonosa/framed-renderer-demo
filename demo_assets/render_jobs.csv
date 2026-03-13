@@ -1,0 +1,4 @@
+artwork_file,frame_color,output_name,frame_width,mat_size,shadow_strength
+art_1.jpg,black,catalog_black_01,55,28,90
+art_2.jpg,oak,catalog_oak_02,70,18,105
+art_3.jpg,white,catalog_white_03,60,24,75
